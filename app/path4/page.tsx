@@ -335,8 +335,8 @@ export default async function Path4Page() {
     <>
       {/* TEXT ALWAYS VISIBLE ONCE UNLOCKED */}
       <p>
-      Look for something nearby the Eco cabins that is missing in one world but present in another. 
-      Your next password is a single four-letter word, all in lower-case.
+      Nearby and north, you will find me on display. Chiles preserved me, through many days. 
+      Iron arms cradle me, hedges standing by. What object am I?
       </p>
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
       {unlockedStep === 4 ? (
