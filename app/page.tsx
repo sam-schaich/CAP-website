@@ -51,82 +51,95 @@ export default async function Home() {
     boxSizing: "border-box",
   }}
 >
-  {/* HEADER */}
-  <header style={{ textAlign: "center" }}>
+{/* HEADER */}
+<header style={{ textAlign: "center" }}>
   <div
     style={{
-      width: "120px",
+      width: "100px",
       height: "2px",
       background: "#5a4632",
-      margin: "0 auto 1rem",
+      margin: "0 auto 0.75rem",
       opacity: 0.6,
     }}
   />
 
-<h1
+  {/* WEBSITE NAME */}
+<div
   className={medieval.className}
   style={{
-    fontSize: "clamp(1.4rem, 4vw, 4.5rem)",
-    marginTop: 0,
-    marginBottom: "0.5rem",
+    fontSize: "clamp(1.7rem, 4.5vw, 3.25rem)",
+    margin: 0,
     letterSpacing: "2px",
-    lineHeight: "1.3",
+    lineHeight: "1.2",
     textTransform: "uppercase",
 
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
-    gap: "0.5rem",
-
-    flexWrap: "nowrap",
-    whiteSpace: "nowrap",
+    gap: "0.6rem",
   }}
 >
-<Image
-  src="/logos/paladin-puzzlers-logo.png"
-  alt=""
-  width={0}
-  height={0}
-  sizes="100vw"
-  style={{
-    width: "clamp(30px, 4vw, 55px)",
-    height: "auto",
-    borderRadius: "8px",
-  }}
-/>
+  <Image
+    src="/logos/paladin-puzzlers-logo.png"
+    alt=""
+    width={0}
+    height={0}
+    sizes="100vw"
+    style={{
+      width: "clamp(30px, 3.5vw, 45px)",
+      height: "auto",
+      borderRadius: "6px",
+    }}
+  />
 
   <span>Paladin Puzzlers</span>
 
-<Image
-  src="/logos/paladin-puzzlers-logo.png"
-  alt=""
-  width={0}
-  height={0}
-  sizes="100vw"
-  style={{
-    width: "clamp(30px, 4vw, 55px)",
-    height: "auto",
-    borderRadius: "8px",
-  }}
-/>
-</h1>
+  <Image
+    src="/logos/paladin-puzzlers-logo.png"
+    alt=""
+    width={0}
+    height={0}
+    sizes="100vw"
+    style={{
+      width: "clamp(30px, 3.5vw, 45px)",
+      height: "auto",
+      borderRadius: "6px",
+    }}
+  />
+</div>
+
+  {/* PUZZLE TITLE */}
+  <div
+    style={{
+      fontSize: "clamp(0.85rem, 2vw, 1.25rem)",
+      marginTop: "0.6rem",
+      lineHeight: "1.4",
+      fontStyle: "italic",
+      padding: "0 1rem",
+    }}
+  >
+    A Rift in Time: A Fantasy Puzzle Adventure Around Furman's Campus.
+  </div>
 
   <div
     style={{
-      width: "120px",
+      width: "100px",
       height: "2px",
       background: "#5a4632",
-      margin: "1rem auto 0",
+      margin: "0.75rem auto 0",
       opacity: 0.6,
     }}
   />
 
+  {/* LOGIN */}
   {user ? (
-    <p style={{ fontSize: "0.9rem", opacity: 0.7, marginTop: "2rem" }}>
+    <p style={{ fontSize: "0.9rem", opacity: 0.7, marginTop: "1rem" }}>
       Logged in as: {user?.email} | <a href="/auth/logout">Log out</a>
     </p>
   ) : (
-    <Link href="/login">Log in</Link>
+    <div style={{ marginTop: "1rem" }}>
+      <Link href="/login">Log in</Link>
+    </div>
   )}
 </header>
 
