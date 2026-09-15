@@ -336,7 +336,8 @@ export default async function Path4Page() {
       {/* TEXT ALWAYS VISIBLE ONCE UNLOCKED */}
       <p>
       Nearby and north, you will find me on display. Chiles preserved me, through many days. 
-      Iron arms cradle me, hedges standing by. What object am I?
+      Iron arms cradle me, hedges standing by. What object am I? </br>
+      Your next password is a single four-letter word, all in lower-case.
       </p>
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
       {unlockedStep === 4 ? (

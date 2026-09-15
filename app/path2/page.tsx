@@ -265,6 +265,16 @@ export default async function Path2Page() {
   ) : (
     <>
       {/* TEXT ALWAYS VISIBLE ONCE UNLOCKED */}
+      <div style={{ margin: "16px 0",     display: "flex",
+    justifyContent: "center", alignItems: "center" }}>
+          <Image
+            src="/path2/Giant_Knight_Watercolor.webp"
+            alt="Watercolor image of a giant knight"
+            width={450}
+            height={300}
+            style={{ width: "100%", maxWidth: "300px", height: "auto", borderRadius: 12, border: "1px solid #ddd" }}
+          />
+        </div>
       <p>
         Your password is a player from team 3 followed by a player of team 5. Your password needs to be entered with no spaces, all lowercase.
       </p>
