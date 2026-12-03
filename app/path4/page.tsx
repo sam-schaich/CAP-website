@@ -302,8 +302,8 @@ export default async function Path4Page() {
   ) : (
     <>
       {/* RIDDLE ALWAYS VISIBLE ONCE UNLOCKED */}
-      <p>The Eco Cabins should help in finding an important name for the next location.
-        However, some things need to be reorganized. Your next passowrd is six letters long, all in lower-case.
+      <p>The Eco Cabins (Cottage, Cabin, Hut, and Shack) should help in finding an important name for the next location. 
+        However, some things need to be reorganized. Your next password is six letters long, all in lower-case.
       </p>
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
       {unlockedStep === 3 ? (

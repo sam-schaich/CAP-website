@@ -136,7 +136,7 @@ export default function AboutPage() {
           (Professor Lindsay Morse in Escape-the-Room design and Professor
           Beauvais Lyons in artistic storytelling) to start developing an
           initial story framework and plans for what ultimately became our
-          <strong> "Back to the FUture"</strong> hunt.
+          <strong> "A Rift in Time"</strong> hunt.
         </p>
       </section>
 
@@ -153,11 +153,11 @@ export default function AboutPage() {
           className={medieval.className}
           style={{ marginTop: 0, marginBottom: "1.5rem" }}
         >
-          Building "Back to the FUture"
+          Building "A Rift in Time"
         </h2>
 
         <p style={{ lineHeight: 1.8, marginBottom: "1.25rem" }}>
-          The bulk of the work on <strong>"Back to the FUture"</strong> was done
+          The bulk of the work on <strong>"A Rift in Time"</strong> was done
           in 2025 and 2026. Professor Harris and Professor Millichap worked on
           designing and testing the puzzles. Professor May worked on the drawing
           designs for the three campus maps, while Natalie Davis did the
@@ -165,11 +165,9 @@ export default function AboutPage() {
         </p>
 
         <p style={{ lineHeight: 1.8, marginBottom: "1.25rem" }}>
-          Sophie Ngo provided the main ideas for the story framework and
-          designed the "Damsel with Scroll" artwork on the homepage. Some of the
-          additional artwork, such as INSERT, were completed by INSERT. Sam
-          Schaich developed our Paladin Puzzlers logo design and built the
-          website.
+          Sophie Ngo provided the main ideas for the story framework and designed the "Damsel with Scroll" artwork on the homepage. 
+          The artwork found in the four puzzle paths was completed by Natalie Davis. 
+          Sam Schaich developed our Paladin Puzzlers logo design and built the website.
         </p>
 
         <p style={{ lineHeight: 1.8 }}>
@@ -200,8 +198,8 @@ export default function AboutPage() {
           We would like to thank several corners of the Furman community for
           supporting this project: the Furman Humanities Center, the Cothran
           Center, the Furman Art Department, the Furman Mathematics Department,
-          and all the members of the Furman community that served as puzzle
-          testers!
+          the Furman Library, and all the members of the Furman community that 
+          served as puzzle testers!
         </p>
       </section>
 
