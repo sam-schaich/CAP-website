@@ -6,12 +6,7 @@ import { default as StepForm } from "./StepForm2";
 import FinalUnlock from "@/components/FinalUnlock";
 import { Cinzel, Uncial_Antiqua } from "next/font/google";
 import Hint from "@/components/Hint";
-console.log("types:", {
-  Hint: typeof Hint,
-  StepForm: typeof StepForm,
-  FinalUnlock: typeof FinalUnlock,
-});
-console.log("Hint keys:", Object.keys(Hint as any));
+
 
 const cinzel = Cinzel({ subsets: ["latin"] });
 const medieval = Uncial_Antiqua({ subsets: ["latin"], weight: "400" });
