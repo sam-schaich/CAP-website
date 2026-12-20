@@ -305,8 +305,29 @@ export default async function Path1Page() {
                     <span style={{ opacity: 0.7 }}>Answer:</span> <strong>{answers["2"]}</strong>
                   </>) : null}
               </p></>
-  ) : (
-    <Step2Client />
+    ) : (
+    <>
+      <Step2Client />
+
+      <details
+        style={{
+          marginTop: 16,
+          padding: "0.75rem 1rem",
+          border: "1px solid #d6c6a8",
+          borderRadius: 8,
+          background: "#faf6ec",
+        }}
+      >
+        <summary style={{ cursor: "pointer", fontWeight: "bold" }}>
+          💡 Need a hint?
+        </summary>
+        <p style={{ marginTop: 12, marginBottom: 0 }}>
+          <strong>Step 2 Hint:</strong> You should be standing on the belltower
+          design in the sidewalk that lies between the two fountains. What
+          could we be counting here?
+        </p>
+      </details>
+    </>
   )}
 </section>
 

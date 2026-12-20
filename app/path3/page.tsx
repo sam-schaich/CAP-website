@@ -5,6 +5,7 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { default as StepForm } from "./StepForm3";
 import FinalUnlock from "@/components/FinalUnlock";
 import { Cinzel, Uncial_Antiqua } from "next/font/google";
+import Hint from "@/components/Hint";
 
 const cinzel = Cinzel({ subsets: ["latin"] });
 const medieval = Uncial_Antiqua({ subsets: ["latin"], weight: "400" });
@@ -273,8 +274,13 @@ export default async function Path3Page() {
 
 
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
-      {unlockedStep === 2 ? (
-        <StepForm path="path3" step={2} />
+            {unlockedStep === 2 ? (
+        <>
+          <StepForm path="path3" step={2} />
+          <Hint label="Step 2 Hint">
+            Have you ever heard of the pigpen cipher?
+          </Hint>
+        </>
       ) : unlockedStep > 2 ? (
         <p>
           ✅ Completed.{" "}
@@ -313,8 +319,14 @@ export default async function Path3Page() {
               />
             </div>
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
-      {unlockedStep === 3 ? (
-        <StepForm path="path3" step={3} />
+            {unlockedStep === 3 ? (
+        <>
+          <StepForm path="path3" step={3} />
+          <Hint label="Step 3 Hint">
+            The center of the labyrinth holds the image that you are looking
+            for.
+          </Hint>
+        </>
       ) : unlockedStep > 3 ? (
         <p>
           ✅ Completed.{" "}

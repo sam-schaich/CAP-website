@@ -5,6 +5,7 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 import StepForm from "./StepForm4";
 import FinalUnlock from "@/components/FinalUnlock";
 import { Cinzel, Uncial_Antiqua } from "next/font/google";
+import Hint from "@/components/Hint";
 
 const cinzel = Cinzel({ subsets: ["latin"] });
 const medieval = Uncial_Antiqua({ subsets: ["latin"], weight: "400" });
@@ -277,7 +278,13 @@ export default async function Path4Page() {
 
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
       {unlockedStep === 2 ? (
-        <StepForm path="path4" step={2} />
+        <>
+          <StepForm path="path4" step={2} />
+          <Hint label="Step 2 Hint">
+            The right plaque can be found in the Asian garden. Be careful
+            crossing the water!
+          </Hint>
+        </>
       ) : unlockedStep > 2 ? (
         <p>
           ✅ Completed.{" "}
@@ -406,8 +413,14 @@ export default async function Path4Page() {
 
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
-      {unlockedStep === 6 && !answers["6"] ? (
-  <StepForm path="path4" step={6} />
+            {unlockedStep === 6 && !answers["6"] ? (
+        <>
+          <StepForm path="path4" step={6} />
+          <Hint label="Step 6 Hint">
+            Check the border of the relevant map. Your morsel is just past the
+            black night.
+          </Hint>
+        </>
       ) : answers["6"] ? (
       <p>
         ✅ Completed.{" "}

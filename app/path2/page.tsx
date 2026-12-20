@@ -5,6 +5,13 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { default as StepForm } from "./StepForm2";
 import FinalUnlock from "@/components/FinalUnlock";
 import { Cinzel, Uncial_Antiqua } from "next/font/google";
+import Hint from "@/components/Hint";
+console.log("types:", {
+  Hint: typeof Hint,
+  StepForm: typeof StepForm,
+  FinalUnlock: typeof FinalUnlock,
+});
+console.log("Hint keys:", Object.keys(Hint as any));
 
 const cinzel = Cinzel({ subsets: ["latin"] });
 const medieval = Uncial_Antiqua({ subsets: ["latin"], weight: "400" });
@@ -286,8 +293,11 @@ export default async function Path2Page() {
       </p>
 
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
-      {unlockedStep === 2 ? (
-        <StepForm path="path2" step={2} />
+            {unlockedStep === 2 ? (
+        <>
+          <StepForm path="path2" step={2} />
+          <Hint label="Step 2 Hint">The tigers are on team four.</Hint>
+        </>
       ) : unlockedStep > 2 ? (
         <p>
           ✅ Completed.{" "}
@@ -388,8 +398,14 @@ Enter your password in all lower-case letters.
       </p>
       <div style={{ height: 24 }} />
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
-      {unlockedStep === 5 ? (
-        <StepForm path="path2" step={5} />
+            {unlockedStep === 5 ? (
+        <>
+          <StepForm path="path2" step={5} />
+          <Hint label="Step 5 Hint">
+            It looks like a soldier got lost walking from the football game to
+            the PAC.
+          </Hint>
+        </>
       ) : unlockedStep > 5 ? (
         <p>
           ✅ Completed.{" "}
