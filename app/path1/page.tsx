@@ -388,10 +388,29 @@ export default async function Path1Page() {
   ) : (
     <>
       {/* TEXT ALWAYS VISIBLE ONCE UNLOCKED */}
+            <p>
+        You now need to combine your last two passwords (filling in the diagram
+        below) and then visit the Duke to inquire about an artifact needed for
+        this puzzle.
+      </p>
+
+      <pre
+        style={{
+          fontFamily: "monospace",
+          background: "#f7f7f7",
+          padding: 12,
+          borderRadius: 8,
+          overflowX: "auto",
+        }}
+      >
+        {`____    ____
+____    ____    ____   .    A    ____    ____
+1  9   ____    ____`}
+      </pre>
+
       <p>
-        You now need to combine your last two passwords and then visit the Duke to inquire about
-        this artifact. Your next password is the first name of another puzzle master that you may just
-        run across at the end of your search. Lower case letters only.
+        Your next password is the first name of the puzzle master whose book you
+        have in hand. Lower case letters only.
       </p>
 
       {/* FORM ONLY IF CURRENT STEP; OTHERWISE SHOW COMPLETED */}
