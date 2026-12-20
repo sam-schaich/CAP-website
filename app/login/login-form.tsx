@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -5,47 +6,60 @@ import { createSupabaseBrowserClient } from "@/lib/supabase/browser";
 
 export default function LoginForm() {
   const supabase = createSupabaseBrowserClient();
-  const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<string | null>(null);
-  const [loading, setLoading] = useState(false);
 
-  async function sendMagicLink(e: React.FormEvent) {
-    e.preventDefault();
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState<string | null>(null);
+
+  async function signInWithGoogle() {
     setLoading(true);
     setStatus(null);
 
-    const { error } = await supabase.auth.signInWithOtp({
-      email,
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
       options: {
-        emailRedirectTo: `${window.location.origin}/auth/callback`,
+        redirectTo: `${window.location.origin}/auth/callback`,
+        queryParams: {
+          access_type: "offline",
+          prompt: "select_account",
+        },
       },
     });
 
-    setLoading(false);
-
-    if (error) setStatus(error.message);
-    else setStatus("Check your email for the magic link.");
+    if (error) {
+      setStatus(error.message);
+      setLoading(false);
+    }
   }
 
   return (
-    <form onSubmit={sendMagicLink} style={{ display: "grid", gap: 12, maxWidth: 420 }}>
-      <label>
-        Email
-        <input
-          type="email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-          style={{ display: "block", width: "100%", padding: 10, marginTop: 6 }}
-          placeholder="you@school.edu"
-        />
-      </label>
-
-      <button type="submit" disabled={loading} style={{ padding: 10 }}>
-        {loading ? "Sending…" : "Send magic link"}
+    <div style={{ maxWidth: 420 }}>
+      <button
+        onClick={signInWithGoogle}
+        disabled={loading}
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: 12,
+          width: "100%",
+          padding: 12,
+          border: "1px solid #ccc",
+          borderRadius: 6,
+          background: "white",
+          color: "#333",
+          fontSize: 16,
+          fontWeight: 500,
+          cursor: loading ? "wait" : "pointer",
+        }}
+      >
+        {loading ? "Connecting..." : "Continue with Google"}
       </button>
 
-      {status && <p>{status}</p>}
-    </form>
+      {status && (
+        <p style={{ color: "red", marginTop: 12 }}>
+          {status}
+        </p>
+      )}
+    </div>
   );
 }
